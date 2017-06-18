@@ -42,6 +42,6 @@
 
 ![2016-05-21_165424](https://user-images.githubusercontent.com/29377493/27263921-f20bda40-547c-11e7-96c7-86febc04fcec.png)
 
-Входные значения чисел X, Y, Z заданы в сегменте данных (в исходном коде строки 15, 16, 17 соответственно).
+Входные значения чисел X, Y, Z заданы в сегменте данных (в исходном коде строки https://github.com/a-dubinin/bsuir-assembler-procedure-parameters/blob/master/KR.asm#L15, https://github.com/a-dubinin/bsuir-assembler-procedure-parameters/blob/master/KR.asm#L16, https://github.com/a-dubinin/bsuir-assembler-procedure-parameters/blob/master/KR.asm#L17 соответственно).
 
 В потоке вывода (см. скриншот выше) в первой строке — результат вычисления в процедуре _UseRegister_, во второй строке — результат вычисления в процедуре _UseGlobals_, в третьей строке — результат вычисления в процедуре _UseStack_.
